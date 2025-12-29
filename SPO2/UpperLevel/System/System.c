@@ -262,6 +262,7 @@ void SYS_Logic_IT(void){
 	if (sysParams.vars.status.flags.AllInited == 0){
 		return;
 	}
+
 	
 	/*ADC count*/
 	//#ifndef NO_FLOAT
@@ -272,6 +273,10 @@ void SYS_Logic_IT(void){
 	sysParams.vars.adc.floatParam[VrelDC] = sysParams.vars.adc.rawADC[VrelDC]*LSB*sysParams.vars.adc.adcCoef[VrelDC];
 	sysParams.vars.adc.floatParam[Vin] = sysParams.vars.adc.rawADC[Vin]*LSB*sysParams.vars.adc.adcCoef[Vin];
 	
+	#if defined(WRONG_RES_ON_VOLTAGE)
+	sysParams.vars.adc.floatParam[VrelDC] = (sysParams.vars.adc.floatParam[VrelDC] > 20)? 24 : 0;
+	sysParams.vars.adc.floatParam[Vin] = (sysParams.vars.adc.floatParam[Vin] > 10) ? 15 : 0;
+	#endif
 	/*Errors*/		
 	float limit = sysParams.consts.adcLimit[Temp];
 	if (sysParams.vars.error.flags.TempFail == 1){
