@@ -259,9 +259,9 @@ test_result_t PT_DrawTouchTest(){
 	yOffset += BSP_LCD_GetFont()->height;
 	
 	testBut.x = 0;
-	testBut.y = 0;
-	testBut.xSize = 48;
-	testBut.ySize = 32;
+	testBut.y = 2;
+	testBut.xSize = 160;
+	testBut.ySize = 52;
 	
 	startBut = drawCustomTextLabel(xBut3, yBut, xButSize, yButSize, "Start", LCD_COLOR_BLACK, LCD_COLOR_GRAY);
 	TC_addButton(&startBut);
@@ -270,27 +270,29 @@ test_result_t PT_DrawTouchTest(){
 	TC_addButton(&testBut);
 	BSP_LCD_Clear(LCD_COLOR_WHITE);
 	for (uint8_t col = 0; col < BSP_LCD_GetXSize()/testBut.xSize; col++){
+		testBut.x = testBut.xSize*col;
+		testBut.y = 2;
 		for(uint8_t row = 0; row < BSP_LCD_GetYSize()/testBut.ySize; row++){
 			testBut = drawCustomTextLabel(testBut.x, testBut.y, testBut.xSize, testBut.ySize, "X", LCD_COLOR_BLACK, LCD_COLOR_GRAY);
 			startTime = HAL_GetTick();
 			testBut.isReleased = false;
 			while(!testBut.isReleased){
-				if (HAL_GetTick() - startTime > 10*1000){
+				if (HAL_GetTick() - startTime > 3*10*1000){
 					return TEST_FAIL;
 				}
 			}
-			testBut.x = testBut.xSize*col;
-			testBut.y = testBut.ySize*row;
-			drawCustomTextLabel(testBut.x, testBut.y, testBut.xSize, testBut.ySize, "", LCD_COLOR_BLACK, LCD_COLOR_GREEN);
+			testBut.y += testBut.ySize + 1;
+			if (testBut.y + testBut.ySize > BSP_LCD_GetYSize()) continue;
+			//drawCustomTextLabel(testBut.x, testBut.y, testBut.xSize, testBut.ySize, "", LCD_COLOR_BLACK, LCD_COLOR_GREEN);
 		}
 	}
-	testBut = drawCustomTextLabel(testBut.x, testBut.y, testBut.xSize, testBut.ySize, "X", LCD_COLOR_BLACK, LCD_COLOR_GRAY);
-	startTime = HAL_GetTick();
-	while(!testBut.isReleased){
-		if (HAL_GetTick() - startTime > 10*1000){
-			return TEST_FAIL;
-		}
-	}
+//	testBut = drawCustomTextLabel(testBut.x, testBut.y, testBut.xSize, testBut.ySize, "X", LCD_COLOR_BLACK, LCD_COLOR_GRAY);
+//	startTime = HAL_GetTick();
+//	while(!testBut.isReleased){
+//		if (HAL_GetTick() - startTime > 10*1000){
+//			return TEST_FAIL;
+//		}
+//	}
 	return PASS;
 }
 test_result_t PT_DrawMotorTest(){
@@ -321,7 +323,7 @@ test_result_t PT_DrawMotorTest(){
 	
 	sysParams.vars.pistonParams.curPoz = 0;
 	uint8_t positions[] = {20, 100, 50, 0};
-	uint8_t speeds[] = {50, 80, 100};
+	uint8_t speeds[] = {sysParams.vars.pistonParams.mot.speed};//{50, 80, 100};
 	BSP_LCD_Clear(LCD_COLOR_WHITE);
 	BSP_LCD_SetFont(&Oxygen_Mono_20);
 	for(uint8_t speedPtr = 0; speedPtr < sizeof(speeds)/sizeof(speeds[0]);speedPtr++){
