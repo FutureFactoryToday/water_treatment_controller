@@ -105,9 +105,9 @@ void initGUI(void){
   #if defined(SERIAL_VERSION)
     offset += BSP_LCD_DisplayStringAt(offset, 245, ".0.", LEFT_MODE);
   #else
-		offset += BSP_LCD_DisplayStringAt(offset, 255, ".", LEFT_MODE);
-		offset += BSP_LCD_DisplayStringAt(offset, 255, intToStr(TEST_NUM), LEFT_MODE);
-		offset += BSP_LCD_DisplayStringAt(offset, 255, ".", LEFT_MODE);
+		offset += BSP_LCD_DisplayStringAt(offset, 245, ".", LEFT_MODE);
+		offset += BSP_LCD_DisplayStringAt(offset, 245, intToStr(TEST_NUM), LEFT_MODE);
+		offset += BSP_LCD_DisplayStringAt(offset, 245, ".", LEFT_MODE);
 	#endif
     offset += BSP_LCD_DisplayStringAt(offset, 245, intToStr(VersLow), LEFT_MODE);
 		frame = 0;
