@@ -27,10 +27,10 @@ int ShowMenuFrame(void) {
     if (menuLines[0].isPressed == true) {
       //Make it blue
 			#if defined (KEB)
-      drawFillArcRec(menuLines[0].x, menuLines[0].y, menuLines[0].xSize, menuLines[0].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-      BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+      drawFillArcRec(menuLines[0].x, menuLines[0].y, menuLines[0].xSize, menuLines[0].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+      BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
       BSP_LCD_SetTextColor(LCD_KEB_COLOR_FONT);
-      BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + 50, FIRST_MENU_BUTTON_POS_Y + 4, ITEM_MENU[0], LEFT_MODE);
+      BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, FIRST_MENU_BUTTON_POS_Y + 4, ITEM_MENU[0], CENTER_MODE);
 			#else
 			drawFillArcRec(menuLines[0].x, menuLines[0].y, menuLines[0].xSize, menuLines[0].ySize, LCD_COLOR_BLUE);
       BSP_LCD_SetBackColor(LCD_COLOR_BLUE);
@@ -44,10 +44,10 @@ int ShowMenuFrame(void) {
       if (sysParams.consts.planerConsts.startType == BY_DAY ||
         sysParams.consts.planerConsts.startType == UNIVERSAL) {
 				#if defined (KEB)
-        drawFillArcRec(menuLines[1].x, menuLines[1].y, menuLines[1].xSize, menuLines[1].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-        BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+        drawFillArcRec(menuLines[1].x, menuLines[1].y, menuLines[1].xSize, menuLines[1].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+        BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
         BSP_LCD_SetTextColor(LCD_KEB_COLOR_FONT);
-        BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + 50, SECOND_MENU_BUTTON_POS_Y + 4, ITEM_MENU[1], LEFT_MODE);
+        BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, SECOND_MENU_BUTTON_POS_Y + 4, ITEM_MENU[1], CENTER_MODE);
 				#else
 				drawFillArcRec(menuLines[1].x, menuLines[1].y, menuLines[1].xSize, menuLines[1].ySize, LCD_COLOR_BLUE);
         BSP_LCD_SetBackColor(LCD_COLOR_BLUE);
@@ -63,10 +63,10 @@ int ShowMenuFrame(void) {
         sysParams.consts.planerConsts.startType == BY_HOUR ||
         sysParams.consts.planerConsts.startType == UNIVERSAL) {
 				#if defined (KEB)
-        drawFillArcRec(menuLines[2].x, menuLines[2].y, menuLines[2].xSize, menuLines[2].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-        BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+        drawFillArcRec(menuLines[2].x, menuLines[2].y, menuLines[2].xSize, menuLines[2].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+        BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
         BSP_LCD_SetTextColor(LCD_KEB_COLOR_FONT);
-        BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + 50, THRID_MENU_BUTTON_POS_Y + 4, ITEM_MENU[2], LEFT_MODE);
+        BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, THRID_MENU_BUTTON_POS_Y + 4, ITEM_MENU[2], CENTER_MODE);
 				#else
 				drawFillArcRec(menuLines[2].x, menuLines[2].y, menuLines[2].xSize, menuLines[2].ySize, LCD_COLOR_BLUE);
         BSP_LCD_SetBackColor(LCD_COLOR_BLUE);
@@ -81,10 +81,10 @@ int ShowMenuFrame(void) {
       if (sysParams.consts.planerConsts.startType == UNIVERSAL ||
         sysParams.consts.planerConsts.startType == IMMEDIATELY) {
 				#if defined (KEB)
-        drawFillArcRec(menuLines[3].x, menuLines[3].y, menuLines[3].xSize, menuLines[3].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-        BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+        drawFillArcRec(menuLines[3].x, menuLines[3].y, menuLines[3].xSize, menuLines[3].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+        BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
         BSP_LCD_SetTextColor(LCD_KEB_COLOR_FONT);
-        BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + 50, FOURTH_MENU_BUTTON_POS_Y + 4, ITEM_MENU[3], LEFT_MODE);
+        BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, FOURTH_MENU_BUTTON_POS_Y + 4, ITEM_MENU[3], CENTER_MODE);
 				#else
 				drawFillArcRec(menuLines[3].x, menuLines[3].y, menuLines[3].xSize, menuLines[3].ySize, LCD_COLOR_BLUE);
         BSP_LCD_SetBackColor(LCD_COLOR_BLUE);
@@ -168,17 +168,17 @@ void createFrame(void) {
 	#endif
 
 	#if defined (KEB)
-	drawFillArcRec(MENU_BUTTON_POS_X, FIRST_MENU_BUTTON_POS_Y, MENU_BUTTON_SIZE_X, MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
-	drawFillArcRec(MENU_BUTTON_POS_X, SECOND_MENU_BUTTON_POS_Y, MENU_BUTTON_SIZE_X, MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
-	drawFillArcRec(MENU_BUTTON_POS_X, THRID_MENU_BUTTON_POS_Y, MENU_BUTTON_SIZE_X, MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
-	drawFillArcRec(MENU_BUTTON_POS_X, FOURTH_MENU_BUTTON_POS_Y, MENU_BUTTON_SIZE_X, MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
+	drawFillArcRec(MENU_BUTTON_POS_X, FIRST_MENU_BUTTON_POS_Y, MENU_BUTTON_SIZE_X, MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	drawFillArcRec(MENU_BUTTON_POS_X, SECOND_MENU_BUTTON_POS_Y, MENU_BUTTON_SIZE_X, MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	drawFillArcRec(MENU_BUTTON_POS_X, THRID_MENU_BUTTON_POS_Y, MENU_BUTTON_SIZE_X, MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	drawFillArcRec(MENU_BUTTON_POS_X, FOURTH_MENU_BUTTON_POS_Y, MENU_BUTTON_SIZE_X, MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
 	
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_GREEN);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
   BSP_LCD_SetTextColor(LCD_KEB_COLOR_FONT);
-	BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, FIRST_MENU_BUTTON_POS_Y + 4, ITEM_MENU[menu_frame_Scroll_cnt], CENTER_MODE);
-  BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, SECOND_MENU_BUTTON_POS_Y + 4, ITEM_MENU[menu_frame_Scroll_cnt + 1], CENTER_MODE);
-  BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, THRID_MENU_BUTTON_POS_Y + 4, ITEM_MENU[menu_frame_Scroll_cnt + 2], CENTER_MODE);
-  BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, FOURTH_MENU_BUTTON_POS_Y + 4, ITEM_MENU[menu_frame_Scroll_cnt + 3], CENTER_MODE);
+	BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, FIRST_MENU_BUTTON_POS_Y + 4, ITEM_MENU[0], CENTER_MODE);
+  BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, SECOND_MENU_BUTTON_POS_Y + 4, ITEM_MENU[1], CENTER_MODE);
+  BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, THRID_MENU_BUTTON_POS_Y + 4, ITEM_MENU[2], CENTER_MODE);
+  BSP_LCD_DisplayStringAt(MENU_BUTTON_POS_X + MENU_BUTTON_SIZE_X/2, FOURTH_MENU_BUTTON_POS_Y + 4, ITEM_MENU[3], CENTER_MODE);
 	#else
   BSP_LCD_SetBackColor(LCD_COLOR_WHITE);
   BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
@@ -221,28 +221,28 @@ void calcButParam() {
 
   //Setting for key "0"
 	#if defined (KEB)
-  menuLines[menu_frame_Scroll_cnt].x = MENU_BUTTON_POS_X;
-  menuLines[menu_frame_Scroll_cnt].y = FIRST_MENU_BUTTON_POS_Y;
-  menuLines[menu_frame_Scroll_cnt].xSize = MENU_BUTTON_SIZE_X;
-  menuLines[menu_frame_Scroll_cnt].ySize = MENU_BUTTON_SIZE_Y;
+  menuLines[0].x = MENU_BUTTON_POS_X;
+  menuLines[0].y = FIRST_MENU_BUTTON_POS_Y;
+  menuLines[0].xSize = MENU_BUTTON_SIZE_X;
+  menuLines[0].ySize = MENU_BUTTON_SIZE_Y;
 
   //Setting for key "1"
-  menuLines[menu_frame_Scroll_cnt + 1].x = MENU_BUTTON_POS_X;
-  menuLines[menu_frame_Scroll_cnt + 1].y = SECOND_MENU_BUTTON_POS_Y;
-  menuLines[menu_frame_Scroll_cnt + 1].xSize = MENU_BUTTON_SIZE_X;
-  menuLines[menu_frame_Scroll_cnt + 1].ySize = MENU_BUTTON_SIZE_Y;
+  menuLines[1].x = MENU_BUTTON_POS_X;
+  menuLines[1].y = SECOND_MENU_BUTTON_POS_Y;
+  menuLines[1].xSize = MENU_BUTTON_SIZE_X;
+  menuLines[1].ySize = MENU_BUTTON_SIZE_Y;
 
   //Setting for key "2"
-  menuLines[menu_frame_Scroll_cnt + 2].x = MENU_BUTTON_POS_X;
-  menuLines[menu_frame_Scroll_cnt + 2].y = THRID_MENU_BUTTON_POS_Y;
-  menuLines[menu_frame_Scroll_cnt + 2].xSize = MENU_BUTTON_SIZE_X;
-  menuLines[menu_frame_Scroll_cnt + 2].ySize = MENU_BUTTON_SIZE_Y;
+  menuLines[2].x = MENU_BUTTON_POS_X;
+  menuLines[2].y = THRID_MENU_BUTTON_POS_Y;
+  menuLines[2].xSize = MENU_BUTTON_SIZE_X;
+  menuLines[2].ySize = MENU_BUTTON_SIZE_Y;
 
   //Setting for key "3"
-  menuLines[menu_frame_Scroll_cnt + 3].x = MENU_BUTTON_POS_X;
-  menuLines[menu_frame_Scroll_cnt + 3].y = FOURTH_MENU_BUTTON_POS_Y;
-  menuLines[menu_frame_Scroll_cnt + 3].xSize = MENU_BUTTON_SIZE_X;
-  menuLines[menu_frame_Scroll_cnt + 3].ySize = MENU_BUTTON_SIZE_Y;
+  menuLines[3].x = MENU_BUTTON_POS_X;
+  menuLines[3].y = FOURTH_MENU_BUTTON_POS_Y;
+  menuLines[3].xSize = MENU_BUTTON_SIZE_X;
+  menuLines[3].ySize = MENU_BUTTON_SIZE_Y;
 	#else
   menuLines[menu_frame_Scroll_cnt].x = FIRST_CURSOR_POS_X;
   menuLines[menu_frame_Scroll_cnt].y = FIRST_CURSOR_POS_Y;

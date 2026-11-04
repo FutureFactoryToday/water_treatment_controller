@@ -82,9 +82,9 @@ int ShowFilterSelectionFrame(void) {
 		}
 		for(uint8_t i = 0; i < sizeof(menuLine) / sizeof(menuLine[0]); i++) {
 			if(menuLine[i].isPressed) {
-				drawFillArcRec(menuLine[i].x - 9, menuLine[i].y - 7, menuLine[i].xSize, menuLine[i].ySize + 4, LCD_COLOR_BLUE);
-				BSP_LCD_SetBackColor(LCD_COLOR_BLUE);
-				BSP_LCD_SetTextColor(LCD_COLOR_WHITE);
+				drawFillArcRec(menuLine[i].x - 9, menuLine[i].y - 7, menuLine[i].xSize, menuLine[i].ySize + 4, LCD_COLOR_KEB_ORANGE);
+				BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+				BSP_LCD_SetTextColor(LCD_KEB_COLOR_FONT);
 				BSP_LCD_DisplayStringAt(menuLine[i].x, menuLine[i].y, ITEM_FILTER_SELECTION[i], LEFT_MODE);
 				//drawDarkTextLabel(3*GAP + 40 + GAP, BSP_LCD_GetYSize()/2 - 80 + i*50, 250, 40, ITEM_FILTER_SELECTION[i]);
 				menuLine[i].isPressed = false;

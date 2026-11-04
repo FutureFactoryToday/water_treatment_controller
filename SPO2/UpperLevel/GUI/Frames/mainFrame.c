@@ -146,7 +146,7 @@ void ShowMainFrame(void) {
         drawFillCustomButton(regenBut.x, regenBut.y, regenBut.xSize, regenBut.ySize, "СЛЕДУЮЩАЯ", NULL,
                              LCD_COLOR_KEB_YELLOW, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
         drawFillCustomButton(menuBut.x, menuBut.y, menuBut.xSize, menuBut.ySize, "МЕНЮ", NULL,
-                             LCD_COLOR_KEB_ALPFA_GREEN, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);				
+                             LCD_COLOR_KEB_ALPFA_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);				
 				#else
         drawFillCustomButton(regenBut.x, regenBut.y, regenBut.xSize, regenBut.ySize, "СЛЕДУЮЩАЯ", &gImage_DROPBUT,
                              LCD_COLOR_DARKBLUE, LCD_COLOR_WHITE, LCD_COLOR_WHITE,false);
@@ -165,7 +165,7 @@ void ShowMainFrame(void) {
         drawFillCustomButton(regenBut.x, regenBut.y, regenBut.xSize, regenBut.ySize, "ПРОМЫВКА", NULL,
                              LCD_COLOR_KEB_YELLOW, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);
         drawFillCustomButton(menuBut.x, menuBut.y, menuBut.xSize, menuBut.ySize, "МЕНЮ", NULL,
-                             LCD_COLOR_KEB_GREEN, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);
+                             LCD_COLOR_KEB_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);
 				#else
         drawFillCustomButton(regenBut.x, regenBut.y, regenBut.xSize, regenBut.ySize, "ПРОМЫВКА", &gImage_DROPBUT,
                              LCD_COLOR_DARKBLUE, LCD_COLOR_WHITE, LCD_COLOR_WHITE,false);
@@ -200,7 +200,7 @@ void ShowMainFrame(void) {
 			if (menuBut.drawPressed == false){
 				#if defined (KEB)
 				drawFillCustomButton(menuBut.x, menuBut.y, menuBut.xSize, menuBut.ySize, "МЕНЮ",
-                             NULL, LCD_COLOR_KEB_ALPFA_GREEN, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
+                             NULL, LCD_COLOR_KEB_ALPFA_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
 				#else
 				drawFillCustomButton(menuBut.x, menuBut.y, menuBut.xSize, menuBut.ySize, "МЕНЮ",
                              &gImage_WRENCHBUT_PHANTOM, LCD_COLOR_PHANTOMBLUE, LCD_COLOR_WHITE,LCD_COLOR_WHITE,false);			
@@ -290,7 +290,7 @@ void ShowMainFrame(void) {
       //ShowMainMenuFrame();
 			if (enableMenu){
 				#if defined (KEB)
-				drawFillCustomButton(255, 80, 200, 60, "МЕНЮ", NULL, LCD_COLOR_KEB_GREEN, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);
+				drawFillCustomButton(255, 80, 200, 60, "МЕНЮ", NULL, LCD_COLOR_KEB_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);
 				#else
 				drawFillCustomButton(255, 80, 200, 60, "МЕНЮ", &gImage_WRENCHBUT, LCD_COLOR_WHITEBLUE, LCD_COLOR_WHITE,LCD_COLOR_WHITE, false);
 				#endif
@@ -322,7 +322,7 @@ void createFrame(void) {
   regenBut = drawFillCustomButton(25, 80, 200, 60, "ПРОМЫВКА", NULL,
                                   LCD_COLOR_KEB_YELLOW, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
   menuBut = drawFillCustomButton(255, 80, 200, 60, "МЕНЮ", NULL,
-                                 LCD_COLOR_KEB_GREEN, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
+                                 LCD_COLOR_KEB_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
 	#else
 	regenBut = drawFillCustomButton(25, 80, 200, 60, "ПРОМЫВКА", &gImage_DROPBUT,
                                   LCD_COLOR_DARKBLUE, LCD_COLOR_WHITE, LCD_COLOR_WHITE,false);
@@ -515,9 +515,9 @@ void updateRemTime(void) {
 		text = " сек";
 	}
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
-	drawFillArcRec(355, 145, 100, 60, LCD_COLOR_GREEN);
+	drawFillArcRec(355, 145, 100, 60, LCD_COLOR_KEB_ALPFA_ORANGE);
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
-	BSP_LCD_SetBackColor(LCD_COLOR_GREEN);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 	
 	uint8_t offset = BSP_LCD_DisplayStringAt(400, 160, intToStr(time), RIGHT_MODE);
 	BSP_LCD_DisplayStringAt(400, 160,text, LEFT_MODE);
@@ -530,9 +530,9 @@ void showStepName(void) {
   int8_t pozNum = PC_pozNum(sysParams.vars.planer.currentStep->poz);
 	if (pozNum == 4) pozNum = 5;
 	if (pozNum == 3){
-		drawCustom2TextLabel(25, 145, 300, 60, ITEM_STEPS[pozNum],ITEM_STEPS[pozNum+1], LCD_COLOR_BLACK, LCD_COLOR_GREEN);	
+		drawCustom2TextLabel(25, 145, 300, 60, ITEM_STEPS[pozNum],ITEM_STEPS[pozNum+1], LCD_COLOR_BLACK, LCD_COLOR_KEB_ALPFA_ORANGE);	
 	} else {
-		drawCustomTextLabel(25, 145, 300, 60, ITEM_STEPS[pozNum], LCD_COLOR_BLACK, LCD_COLOR_GREEN);
+		drawCustomTextLabel(25, 145, 300, 60, ITEM_STEPS[pozNum], LCD_COLOR_BLACK, LCD_COLOR_KEB_ALPFA_ORANGE);
 	}
  
 }

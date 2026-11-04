@@ -28,7 +28,7 @@
 #define HOME_BUT_X 430
 #define HOME_BUT_Y 0
 
-#define MODE_STATUS_TEXT_X 105
+#define MODE_STATUS_TEXT_X BSP_LCD_GetXSize()/2
 #define MODE_STATUS_TEXT_Y 16
 
 #define SMALL_LOGO_X  430

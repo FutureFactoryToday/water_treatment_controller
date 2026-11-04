@@ -15,15 +15,15 @@ int ShowMainMenuFrame(void){
 		}
 		/*Button pressed*/
     if (customerBut.isPressed == true){
-			//drawFillCustomButton(25, 80, 200, 60, "ПРОМЫВКА", &gImage_DROPBUT, true);
+			drawFillButton(140, 70, 200, 60, "ПОЛЬЗОВАТЕЛЬ", false);
 			customerBut.isPressed = false;
 		}
 		if (serviceBut.isPressed == true){
-			//drawFillCustomButton(255, 80, 200, 60, "МЕНЮ", &gImage_DROPBUT, true);
+			drawFillButton(140, 140, 200, 60, "ИНЖЕНЕР", false);
 			serviceBut.isPressed = false;
 		}
         if (historyBut.isPressed == true){
-			//drawFillButton(260, 200, 200, 60, "Контакты", true);
+			drawFillButton(140, 210, 200, 60, "ИСТОРИЯ", false);
 			historyBut.isPressed = false;
 		}
        

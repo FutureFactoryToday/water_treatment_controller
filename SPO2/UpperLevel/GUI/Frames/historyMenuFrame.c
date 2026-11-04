@@ -31,8 +31,8 @@ int ShowHistoryMenuFrame(void)
          if(menuLines[0].isPressed == true){
             //Make it blue
 						#if defined (KEB)
-						drawFillArcRec(menuLines[0].x, menuLines[0].y, menuLines[0].xSize, menuLines[0].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+						drawFillArcRec(menuLines[0].x, menuLines[0].y, menuLines[0].xSize, menuLines[0].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 						BSP_LCD_SetTextColor(LCD_COLOR_BLACK);							
 						BSP_LCD_DisplayStringAt(HISTORY_MENU_BUTTON_POS_X + HISTORY_MENU_BUTTON_SIZE_X/2, FIRST_HISTORY_MENU_BUTTON_POS_Y + 4,ITEM_HISTORY_MENU[0],CENTER_MODE);
 						#else
@@ -46,8 +46,8 @@ int ShowHistoryMenuFrame(void)
          if(menuLines[1].isPressed == true){
 						//Make it blue
 						#if defined (KEB)
-						drawFillArcRec(menuLines[1].x, menuLines[1].y, menuLines[1].xSize, menuLines[1].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+						drawFillArcRec(menuLines[1].x, menuLines[1].y, menuLines[1].xSize, menuLines[1].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 						BSP_LCD_SetTextColor(LCD_COLOR_BLACK);							
 						BSP_LCD_DisplayStringAt(HISTORY_MENU_BUTTON_POS_X + HISTORY_MENU_BUTTON_SIZE_X/2, SECOND_HISTORY_MENU_BUTTON_POS_Y + 4,ITEM_HISTORY_MENU[1],CENTER_MODE);						
 						#else
@@ -61,8 +61,8 @@ int ShowHistoryMenuFrame(void)
          if(menuLines[2].isPressed == true){
 						//Make it blue
 						#if defined (KEB)
-						drawFillArcRec(menuLines[2].x, menuLines[2].y, menuLines[2].xSize, menuLines[2].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+						drawFillArcRec(menuLines[2].x, menuLines[2].y, menuLines[2].xSize, menuLines[2].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 						BSP_LCD_SetTextColor(LCD_COLOR_BLACK);							
 						BSP_LCD_DisplayStringAt(HISTORY_MENU_BUTTON_POS_X + HISTORY_MENU_BUTTON_SIZE_X/2, THRID_HISTORY_MENU_BUTTON_POS_Y + 4,ITEM_HISTORY_MENU[2],CENTER_MODE);	
 						#else
@@ -76,8 +76,8 @@ int ShowHistoryMenuFrame(void)
          if(menuLines[3].isPressed == true){
 						//Make it blue
 						#if defined (KEB)
-						drawFillArcRec(menuLines[3].x, menuLines[3].y, menuLines[3].xSize, menuLines[3].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+						drawFillArcRec(menuLines[3].x, menuLines[3].y, menuLines[3].xSize, menuLines[3].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 						BSP_LCD_SetTextColor(LCD_COLOR_BLACK);							
 						BSP_LCD_DisplayStringAt(HISTORY_MENU_BUTTON_POS_X + HISTORY_MENU_BUTTON_SIZE_X/2, FOURTH_HISTORY_MENU_BUTTON_POS_Y + 4,ITEM_HISTORY_MENU[3],CENTER_MODE);
 						#else
@@ -91,8 +91,8 @@ int ShowHistoryMenuFrame(void)
          if(menuLines[4].isPressed == true){
 						//Make it blue
 						#if defined (KEB)
-						drawFillArcRec(menuLines[4].x, menuLines[4].y, menuLines[4].xSize, menuLines[4].ySize, LCD_COLOR_KEB_ALPFA_GREEN);
-						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+						drawFillArcRec(menuLines[4].x, menuLines[4].y, menuLines[4].xSize, menuLines[4].ySize, LCD_COLOR_KEB_ALPFA_ORANGE);
+						BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 						BSP_LCD_SetTextColor(LCD_COLOR_BLACK);							
 						BSP_LCD_DisplayStringAt(HISTORY_MENU_BUTTON_POS_X + HISTORY_MENU_BUTTON_SIZE_X/2, FIVE_HISTORY_MENU_BUTTON_POS_Y + 4,ITEM_HISTORY_MENU[4],CENTER_MODE);						
 					  #else
@@ -196,13 +196,13 @@ void createFrame(void){
 	#endif
 	
 	#if defined (KEB)
-	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, FIRST_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
-	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, SECOND_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
-	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, THRID_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
-	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, FOURTH_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
-	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, FIVE_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_GREEN);
+	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, FIRST_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, SECOND_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, THRID_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, FOURTH_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	drawFillArcRec(HISTORY_MENU_BUTTON_POS_X, FIVE_HISTORY_MENU_BUTTON_POS_Y, HISTORY_MENU_BUTTON_SIZE_X, HISTORY_MENU_BUTTON_SIZE_Y, LCD_COLOR_KEB_ORANGE);
 	
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_GREEN);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	
 	BSP_LCD_DisplayStringAt(HISTORY_MENU_BUTTON_POS_X + HISTORY_MENU_BUTTON_SIZE_X/2, FIRST_HISTORY_MENU_BUTTON_POS_Y + 4,ITEM_HISTORY_MENU[0],CENTER_MODE);

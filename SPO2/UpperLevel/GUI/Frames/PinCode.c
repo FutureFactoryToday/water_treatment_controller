@@ -116,7 +116,7 @@ void createPinFrame(){
     BSP_LCD_SetFont(&Oxygen_Mono_24);
 	pinTextArea = drawTextLabel(BSP_LCD_GetXSize()/2 - 150, PIN_BOX_Y, 300, BSP_LCD_GetFont()->height + 30,&pinString);    
 	BSP_LCD_SetFont(&PIN_FONT);
-	enterBut = drawFillButton(BSP_LCD_GetXSize()/2 - 50, ENTER_BUT_Y, 100, BSP_LCD_GetFont()->height + 10,(*(pinFrameText + BUT_PIN_TEXT)), false);
+	enterBut = drawFillButton(BSP_LCD_GetXSize()/2 - 50, ENTER_BUT_Y, 100, BSP_LCD_GetFont()->height + 10,(*(pinFrameText + BUT_PIN_TEXT)), true);
 	
 	TC_addButton(&pinTextArea);
 	TC_addButton(&retBut);

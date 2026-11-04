@@ -86,8 +86,8 @@ button_t drawFillButton (uint16_t xPos, uint16_t yPos, uint16_t xSize, uint16_t 
 	if(isTouch)
 	{
 		#if defined (KEB)
-			BSP_LCD_SetTextColor(LCD_COLOR_KEB_GREEN);
-			BSP_LCD_SetBackColor(LCD_COLOR_KEB_GREEN);
+			BSP_LCD_SetTextColor(LCD_COLOR_KEB_ORANGE);
+			BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
 		#else
 			BSP_LCD_SetTextColor(LCD_COLOR_BLUE);
 			BSP_LCD_SetBackColor(LCD_COLOR_BLUE);
@@ -96,8 +96,8 @@ button_t drawFillButton (uint16_t xPos, uint16_t yPos, uint16_t xSize, uint16_t 
 	else
 	{
 		#if defined (KEB)
-			BSP_LCD_SetTextColor(LCD_COLOR_KEB_ALPFA_GREEN);
-			BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+			BSP_LCD_SetTextColor(LCD_COLOR_KEB_ALPFA_ORANGE);
+			BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 		#else
 			BSP_LCD_SetTextColor(LCD_COLOR_WHITEBLUE);
 			BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
@@ -284,7 +284,7 @@ button_t drawTextLabel (uint16_t xPos, uint16_t yPos, uint16_t xSize, uint16_t y
 
 
 	#if defined (KEB)
-	BSP_LCD_SetTextColor(LCD_COLOR_KEB_ALPFA_GREEN);
+	BSP_LCD_SetTextColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 	#else
 	BSP_LCD_SetTextColor(LCD_COLOR_WHITEBLUE);
 	#endif
@@ -507,7 +507,7 @@ button_t drawCustom3TextLabel (uint16_t xPos, uint16_t yPos, uint16_t xSize, uin
 
 	BSP_LCD_DrawBuffer_Start(xPos,yPos,xSize,ySize, LCD_COLOR_WHITE);
 	#if defined (KEB)
-	BSP_LCD_SetTextColor(LCD_COLOR_KEB_GREEN);
+	BSP_LCD_SetTextColor(LCD_COLOR_KEB_ORANGE);
 	#else
 	BSP_LCD_SetTextColor(LCD_COLOR_BLUE);
 	#endif
@@ -522,7 +522,7 @@ button_t drawCustom3TextLabel (uint16_t xPos, uint16_t yPos, uint16_t xSize, uin
  
  
  	#if defined (KEB)
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_GREEN);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	#else
 	BSP_LCD_SetBackColor(LCD_COLOR_BLUE);
@@ -564,7 +564,7 @@ button_t drawLightTextLabel (uint16_t xPos, uint16_t yPos, uint16_t xSize, uint1
 	BSP_LCD_DrawBuffer_Start(xPos,yPos,xSize,ySize, LCD_COLOR_WHITE);
 	
 	#if defined (KEB)
-	BSP_LCD_SetTextColor(LCD_COLOR_KEB_ALPFA_GREEN);
+	BSP_LCD_SetTextColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 	#else
 	BSP_LCD_SetTextColor(LCD_COLOR_WHITEBLUE);
 	#endif
@@ -579,7 +579,7 @@ button_t drawLightTextLabel (uint16_t xPos, uint16_t yPos, uint16_t xSize, uint1
  
  
  	#if defined (KEB)
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_GREEN);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	#else
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
@@ -610,7 +610,7 @@ void drawMainBar(bool returnBut, bool homeBut, uint16_t xPosLogo, uint16_t yPosL
     }
 		#elif defined (KEB)
 		if(homeBut) {
-        BSP_LCD_DrawBitmap(HOME_BUT_X - 20, HOME_BUT_Y + 1, &keb_Logo_home);
+        BSP_LCD_DrawBitmap(HOME_BUT_X - 15, HOME_BUT_Y + 5, &keb_Logo_home);
     }
 		#else
 	  if(homeBut) {
@@ -627,7 +627,7 @@ void drawMainBar(bool returnBut, bool homeBut, uint16_t xPosLogo, uint16_t yPosL
     }
 		#elif defined (KEB)
 		if(returnBut)
-        BSP_LCD_DrawBitmap(RETURN_BUT_POS_X + 10, RETURN_BUT_POS_Y + 1, &keb_Logo_return);		
+        BSP_LCD_DrawBitmap(RETURN_BUT_POS_X + 15, RETURN_BUT_POS_Y + 5, &keb_Logo_return);		
 		#else
     if(returnBut)
         BSP_LCD_DrawBitmap(RETURN_BUT_POS_X + 10, RETURN_BUT_POS_Y + 10, &gImage_RETURNARROW);
@@ -649,7 +649,7 @@ void drawMainBar(bool returnBut, bool homeBut, uint16_t xPosLogo, uint16_t yPosL
 		#if defined (GEYSER)
     BSP_LCD_DisplayStringAt(MODE_STATUS_TEXT_X + 105, MODE_STATUS_TEXT_Y, label, LEFT_MODE);
 		#else
-		BSP_LCD_DisplayStringAt(MODE_STATUS_TEXT_X, MODE_STATUS_TEXT_Y, label, LEFT_MODE);
+		BSP_LCD_DisplayStringAt(MODE_STATUS_TEXT_X, MODE_STATUS_TEXT_Y, label, CENTER_MODE);
 		#endif
 }
 
@@ -664,7 +664,7 @@ void drawStatusBarOkCancelCustom(uint8_t* okBut, uint8_t* cancelBut)
 	#if defined (GEYSER)
 	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_WHITEBLUE);
 	#endif
@@ -672,7 +672,7 @@ void drawStatusBarOkCancelCustom(uint8_t* okBut, uint8_t* cancelBut)
   #if defined (GEYSER)
 	BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
 	#endif
@@ -699,7 +699,7 @@ void drawStatusBarSave(uint8_t* label)
 	#if defined (GEYSER)
 	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_WHITEBLUE);
 	#endif
@@ -708,7 +708,7 @@ void drawStatusBarSave(uint8_t* label)
 	#if defined (GEYSER)
 	BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
 	#endif
@@ -723,7 +723,7 @@ void drawStatusBarSave(uint8_t* label)
 	#if defined (GEYSER)
 	BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
 	#endif
@@ -743,7 +743,7 @@ void drawStatusBarLabel(uint8_t* label)
 	#if defined (GEYSER)
 	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X,STATUSBAR_POS_Y,STATUSBAR_SIZE_X,STATUSBAR_SIZE_Y, LCD_COLOR_WHITEBLUE);
 	#endif
@@ -751,7 +751,7 @@ void drawStatusBarLabel(uint8_t* label)
 	#if defined (GEYSER)
 	BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
 	#endif
@@ -772,7 +772,7 @@ void drawStatusBarEmpty()
 	#if defined (GEYSER)
 	BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
 	#endif
@@ -788,7 +788,7 @@ void drawMainStatusBar(uint16_t nextСycleTime, uint16_t сurrentWaterConsumptio
 	#if defined (GEYSER)
 	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X, STATUSBAR_POS_Y, CLOCK_X, STATUSBAR_SIZE_Y,LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X, STATUSBAR_POS_Y, CLOCK_X, STATUSBAR_SIZE_Y,LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X, STATUSBAR_POS_Y, CLOCK_X, STATUSBAR_SIZE_Y,LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_DrawBuffer_Start(STATUSBAR_POS_X, STATUSBAR_POS_Y, CLOCK_X, STATUSBAR_SIZE_Y,LCD_COLOR_WHITEBLUE);
 	#endif
@@ -809,7 +809,7 @@ void drawMainStatusBar(uint16_t nextСycleTime, uint16_t сurrentWaterConsumptio
 		#if defined (GEYSER)
 		BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 		#elif defined (KEB)
-		BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+		BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 		#else
 		BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
 		#endif
@@ -832,7 +832,7 @@ void drawMainStatusBar(uint16_t nextСycleTime, uint16_t сurrentWaterConsumptio
 	#if defined (GEYSER)
 	BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
 	#endif
@@ -876,7 +876,7 @@ void drawMainStatusBar(uint16_t nextСycleTime, uint16_t сurrentWaterConsumptio
 		#if defined (GEYSER)
 		BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 		#elif defined (KEB)
-		BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+		BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 		#else
 		BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
 		#endif
@@ -986,8 +986,8 @@ void drawClock(void){
 	BSP_LCD_SetTextColor(LCD_COLOR_GEYSER_GREEN);
 	BSP_LCD_SetBackColor(LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_SetTextColor(LCD_COLOR_KEB_ORANGE);
-	BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_SetTextColor(LCD_COLOR_KEB_WHITEBLUE);
+	BSP_LCD_SetBackColor(LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_SetTextColor(LCD_COLOR_WHITEBLUE);
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITEBLUE);
@@ -997,7 +997,7 @@ void drawClock(void){
 	#if defined (GEYSER)
 	BSP_LCD_DrawBuffer_Start(HOUR_X, STATUSBAR_POS_Y, 90, STATUSBAR_SIZE_Y,LCD_COLOR_GEYSER_GREEN);
 	#elif defined (KEB)
-	BSP_LCD_DrawBuffer_Start(HOUR_X, STATUSBAR_POS_Y, CLOCK_BUFF_LENGTH_X, STATUSBAR_SIZE_Y,LCD_COLOR_KEB_ORANGE);
+	BSP_LCD_DrawBuffer_Start(HOUR_X, STATUSBAR_POS_Y, CLOCK_BUFF_LENGTH_X, STATUSBAR_SIZE_Y, LCD_COLOR_KEB_WHITEBLUE);
 	#else
 	BSP_LCD_DrawBuffer_Start(HOUR_X, STATUSBAR_POS_Y, 90, STATUSBAR_SIZE_Y,LCD_COLOR_WHITEBLUE);
 	#endif
