@@ -144,7 +144,7 @@ void ShowMainFrame(void) {
 				BSP_LCD_SetFont(&Oxygen_Mono_20);
 				#if defined (KEB)
         drawFillCustomButton(regenBut.x, regenBut.y, regenBut.xSize, regenBut.ySize, "СЛЕДУЮЩАЯ", NULL,
-                             LCD_COLOR_KEB_YELLOW, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
+                             LCD_COLOR_KEB_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
         drawFillCustomButton(menuBut.x, menuBut.y, menuBut.xSize, menuBut.ySize, "МЕНЮ", NULL,
                              LCD_COLOR_KEB_ALPFA_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);				
 				#else
@@ -163,7 +163,7 @@ void ShowMainFrame(void) {
 				BSP_LCD_SetFont(&Oxygen_Mono_20);
 				#if defined (KEB)
         drawFillCustomButton(regenBut.x, regenBut.y, regenBut.xSize, regenBut.ySize, "ПРОМЫВКА", NULL,
-                             LCD_COLOR_KEB_YELLOW, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);
+                             LCD_COLOR_KEB_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);
         drawFillCustomButton(menuBut.x, menuBut.y, menuBut.xSize, menuBut.ySize, "МЕНЮ", NULL,
                              LCD_COLOR_KEB_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK, false);
 				#else
@@ -320,7 +320,7 @@ void createFrame(void) {
 	BSP_LCD_SetFont(&Oxygen_Mono_20);
 	#if defined (KEB)
   regenBut = drawFillCustomButton(25, 80, 200, 60, "ПРОМЫВКА", NULL,
-                                  LCD_COLOR_KEB_YELLOW, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
+                                  LCD_COLOR_KEB_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
   menuBut = drawFillCustomButton(255, 80, 200, 60, "МЕНЮ", NULL,
                                  LCD_COLOR_KEB_ORANGE, LCD_COLOR_WHITE, LCD_COLOR_BLACK,false);
 	#else
