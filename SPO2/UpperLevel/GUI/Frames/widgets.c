@@ -63,12 +63,23 @@ button_t drawFillButton (uint16_t xPos, uint16_t yPos, uint16_t xSize, uint16_t 
 	
 	#if defined (KEB)
 	uint16_t radius;
-	if(ySize < 45) {
+//	if(ySize < 45) {
+//		radius = ySize/2; 
+//	}
+//	else {
+//		radius = ySize/3; 
+//	}
+    
+    if (ySize <= 35) {
 		radius = ySize/2; 
 	}
-	else {
+	else if (ySize > 35 && ySize < 45){
+		radius = ySize/5; 
+	}
+    else {
 		radius = ySize/3; 
 	}
+        
 	#else
 	uint16_t radius = ySize/4;
 	#endif
@@ -104,7 +115,7 @@ button_t drawFillButton (uint16_t xPos, uint16_t yPos, uint16_t xSize, uint16_t 
 		#endif
 	}
 
-	BSP_LCD_DrawBuffer_Start(xPos,yPos,xSize,ySize, LCD_COLOR_WHITE);
+	BSP_LCD_DrawBuffer_Start(xPos,yPos,xSize,ySize + 1, LCD_COLOR_WHITE);
 	
 	BSP_LCD_FillRect(xPos, yPos + radius, xSize, ySize - radius * 2);
 	BSP_LCD_FillRect(xPos + radius, yPos, xSize - radius * 2, ySize + 1);
@@ -156,7 +167,7 @@ button_t drawFillCustomButton (uint16_t xPos, uint16_t yPos, uint16_t xSize, uin
 
 	BSP_LCD_SetBackColor(backColor);
 	
-	BSP_LCD_DrawBuffer_Start(xPos,yPos,xSize,ySize, backColor);
+	BSP_LCD_DrawBuffer_Start(xPos,yPos,xSize,ySize+1, backColor);
 		
 	BSP_LCD_SetTextColor(butColor);
 	BSP_LCD_FillRect(xPos, yPos + radius, xSize, ySize - radius * 2);
@@ -301,10 +312,10 @@ button_t drawTextLabel (uint16_t xPos, uint16_t yPos, uint16_t xSize, uint16_t y
 	BSP_LCD_FillRect(xPos + 1, yPos + radius + 1, xSize - 2, ySize - radius * 2);
 	BSP_LCD_FillRect(xPos + radius + 1, yPos + 1, xSize - radius * 2, ySize - 1);
 	
-	BSP_LCD_FillCircle(xPos + radius + 1, yPos + radius + 1, radius);
-	BSP_LCD_FillCircle(xPos + radius + 1, (yPos + ySize) - radius - 1, radius);
-	BSP_LCD_FillCircle((xPos + xSize) - radius - 1, (yPos + ySize) - radius - 1, radius);
-	BSP_LCD_FillCircle((xPos + xSize) - radius - 1, yPos + radius + 1, radius);
+	BSP_LCD_FillCircle(xPos + radius, yPos + radius, radius - 1);
+	BSP_LCD_FillCircle(xPos + radius, (yPos + ySize) - radius, radius - 1 );
+	BSP_LCD_FillCircle((xPos + xSize) - radius, (yPos + ySize) - radius, radius - 1);
+	BSP_LCD_FillCircle((xPos + xSize) - radius, yPos + radius, radius - 1);
 //    }
 //    else
 //    {
@@ -926,7 +937,7 @@ void drawScrollButton (uint16_t scPos)
 	
 	#if defined (KEB)
 	BSP_LCD_DrawBitmap(UP_ARROW_POS_X, UP_ARROW_POS_Y, &keb_Logo_arrow_up);
-	BSP_LCD_DrawBitmap(DOWN_ARROW_POS_X, DOWN_ARROW_POS_Y - 10, &keb_Logo_arrow_down);
+	BSP_LCD_DrawBitmap(DOWN_ARROW_POS_X, DOWN_ARROW_POS_Y, &keb_Logo_arrow_down);
 	#else
 	BSP_LCD_DrawBuffer_Start(SCROLLKEYUP_POS_X, SCROLLKEYUP_POS_Y, SCROLLKEYUP_SIZE_X, SCROLLKEYUP_SIZE_Y + 1,LCD_COLOR_WHITE);
 

@@ -57,15 +57,15 @@ wtc_time_t CAL_showFrame(wtc_time_t* time){
 				updateFlags.sec = false; sysParams.vars.frameWDTTim = SOFT_WDT_TIM_VAL_DEF; 
 			} 
 			if (setMonth.isPressed == 1){
-				drawDarkTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10, 150, 40,getFormatedTimeFromSource("MM",&displayedTime));
+				drawDarkTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10, 150, 45,getFormatedTimeFromSource("MM",&displayedTime));
 				setMonth.isPressed = 0;
 			}
 			if (setDay.isPressed == 1){
-				drawDarkTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10 - 60, 150, 40,getFormatedTimeFromSource("DD",&displayedTime));
+				drawDarkTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10 - 60, 150, 45,getFormatedTimeFromSource("DD",&displayedTime));
 				setDay.isPressed = 0;
 			}
 			if (setYear.isPressed == 1){
-				drawDarkTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10 + 60, 150, 40,getFormatedTimeFromSource("YYYY",&displayedTime));
+				drawDarkTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10 + 60, 150, 45,getFormatedTimeFromSource("YYYY",&displayedTime));
 				setYear.isPressed = 0;
 			}
 			if (setMonth.isReleased == 1){
@@ -146,19 +146,19 @@ void drawMonth(){
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITE);
 	BSP_LCD_DisplayStringAt(BSP_LCD_GetXSize()/2 - 120,BSP_LCD_GetYSize()/2 - 10, ITEM_CALENDAR_FRAME[1], LEFT_MODE);
-	setMonth = drawTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10, 150, 40,getFormatedTimeFromSource("MM",&displayedTime));	
+	setMonth = drawTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10, 150, 45,getFormatedTimeFromSource("MM",&displayedTime));	
 }
 void drawYear(){
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITE);
 	BSP_LCD_DisplayStringAt(BSP_LCD_GetXSize()/2 - 120,BSP_LCD_GetYSize()/2 - 10 - 60, ITEM_CALENDAR_FRAME[0], LEFT_MODE);
-	setDay = drawTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10 - 60, 150, 40,getFormatedTimeFromSource("DD",&displayedTime));	
+	setDay = drawTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10 - 60, 150, 45,getFormatedTimeFromSource("DD",&displayedTime));	
 }
 void drawDay(){
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITE);
 	BSP_LCD_DisplayStringAt(BSP_LCD_GetXSize()/2 - 120,BSP_LCD_GetYSize()/2 - 10 + 60, ITEM_CALENDAR_FRAME[2], LEFT_MODE);
-	setYear = drawTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10 + 60, 150, 40,getFormatedTimeFromSource("YYYY",&displayedTime));	
+	setYear = drawTextLabel(BSP_LCD_GetXSize()/2 + GAP, BSP_LCD_GetYSize()/2 - 10 + 60, 150, 45,getFormatedTimeFromSource("YYYY",&displayedTime));	
 }
 
 //void drawMonth (void){

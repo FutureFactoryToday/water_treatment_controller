@@ -61,7 +61,7 @@ void createFrame(void)
 	wtc_time_t tempDate = intToWTCTime(sysParams.consts.planerConsts.lastService + sysParams.consts.planerConsts.monthBetweenService*30*24*60*60);//*addMonth(&sysParams.consts.planerConsts.lastService,sysParams.consts.planerConsts.monthBetweenService);
 	uint8_t* text = (compareDate(&sysParams.vars.sysTime,&tempDate) < 0)? getFormatedTimeFromSource("DD MMM YYYY", &tempDate):ITEM_SERVICE_INFO[4];
 	
-	drawTextLabel(BSP_LCD_GetXSize()/2 - 150, SECOND_CURSOR_POS_Y + 30, 300, 40, text);
+	drawTextLabel(BSP_LCD_GetXSize()/2 - 150, SECOND_CURSOR_POS_Y + 30, 300, 45, text);
 	
 	serviceComplBut = drawFillButton(BSP_LCD_GetXSize()/2 - 150, THRID_CURSOR_POS_Y + 50, 300, 40, ITEM_SERVICE_INFO[3], false);
 

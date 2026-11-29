@@ -89,7 +89,7 @@ void createFrame(void)
 	markLines();	
 	/*Add buttons parameters*/
 	
-	drawStaticLines();
+	//drawStaticLines();
 }
 
 void markLines(){

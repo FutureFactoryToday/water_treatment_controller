@@ -42,21 +42,21 @@ int ShowHistoryErrorsFrame(void) {
     if (goHome) {
       return -1;
     }
-		if (scrollUpBut.isReleased == true) {
+	if (scrollUpBut.isReleased == true) {
       // Make it blue
-			if (firstEl){
-				firstEl--;
-				RefreshScreen();
-			}
-      scrollUpBut.isReleased = false;
+        if (firstEl){
+            firstEl--;
+            RefreshScreen();
+        }
+        scrollUpBut.isReleased = false;
     }
     if (scrollDwnBut.isReleased == true) {
       // Make it blue
-			uint32_t available = MIN(sysParams.consts.storedEntryNum, DAYS_TO_STORE);
-			if (available > 4 && firstEl < available - 4){
-				firstEl++;
-				RefreshScreen();
-			}
+        uint32_t available = MIN(sysParams.consts.storedEntryNum, DAYS_TO_STORE);
+        if (available > 6 && firstEl < available - 6){
+            firstEl++;
+            RefreshScreen();
+        }
       scrollDwnBut.isReleased = false;
     }
   }
@@ -68,8 +68,7 @@ void createFrame(void) {
 
   drawClock();
 
-	RefreshScreen();
-
+  RefreshScreen();
   /*Add buttons parameters*/
   calcButParam();
 }
@@ -88,27 +87,24 @@ void createFrame(void) {
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	if (errorsNum){
 		drawScrollButton(0);
-		uint8_t max = MIN(errorsNum,4);
+		uint8_t max = MIN(errorsNum,6);
 		for(uint8_t i = 0; i < max; i++){
 			offset = FIRST_CURSOR_POS_X + 9;
-			wtc_time_t time = intToWTCTime(displayData[(max - i - 1)].timeStamp);
-			
-			offset += BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + (i)*STATIC_LINE_SPASER + 9, getFormatedTimeFromSource("YYYY.MM.DD hh:mm",&time),LEFT_MODE);
-			//offset += BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + (i)*STATIC_LINE_SPASER + 9, ITEM_HISTORY_ERROR[1] ,LEFT_MODE);
+			wtc_time_t time = intToWTCTime(displayData[(max - i - 1)].timeStamp);			
+			offset += BSP_LCD_DisplayStringAt(offset,KEB_STATIC_LINE_Y + (i)*KEB_STATIC_LINE_SPASER + 4, getFormatedTimeFromSource("YYYY.MM.DD hh:mm",&time),LEFT_MODE);
 			uint32_t cause = displayData[(max - i - 1)].cause;
 			uint8_t N = 0;
 			while(cause > 0 && N < 20){
 				cause >>= 1;
 				N++;	
 			}
-			offset += BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + (i)*STATIC_LINE_SPASER + 9, ITEM_HISTORY_ERROR[5+N] ,LEFT_MODE);
-			
+			offset += BSP_LCD_DisplayStringAt(offset,KEB_STATIC_LINE_Y + (i)*KEB_STATIC_LINE_SPASER + 4, ITEM_HISTORY_ERROR[5+N] ,LEFT_MODE);
 		}
-		drawStaticLines();
+		//drawStaticLines();
 	} else {
 		BSP_LCD_SetBackColor(LCD_COLOR_WHITE);
 		BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
-		BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + STATIC_LINE_SPASER + 9, ITEM_HISTORY_ERROR[1],LEFT_MODE);
+		BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + STATIC_LINE_SPASER + 10, ITEM_HISTORY_ERROR[1],LEFT_MODE);
 	}
 }
 

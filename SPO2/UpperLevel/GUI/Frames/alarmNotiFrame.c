@@ -66,9 +66,9 @@ void createFrame(void) {
   drawStatusBarOkCancel();
 
   BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
-  drawFillArcRec(X_START, Y_START, X_SIZE, Y_SIZE, LCD_COLOR_PHANTOMBLUE);
-  BSP_LCD_SetTextColor(LCD_COLOR_WHITE);
-  BSP_LCD_SetBackColor(LCD_COLOR_PHANTOMBLUE);
+  drawFillArcRec(X_START, Y_START, X_SIZE, Y_SIZE, LCD_COLOR_KEB_ORANGE);
+  BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
+  BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
   uint8_t offset = 0;
   offset = BSP_LCD_DisplayStringAt(X_START + 45, Y_START + Y_SIZE / 4, "+", LEFT_MODE);
   BSP_LCD_DisplayStringAt(X_START + 45 + offset, Y_START + Y_SIZE / 4, intToStr(phone), LEFT_MODE);

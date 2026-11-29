@@ -52,7 +52,7 @@ int ShowHistoryFilterFrame(void) {
     }
     if (scrollDwnBut.isReleased == true) {
       // Make it blue
-			if (sysParams.consts.storedWashNum > 3 && firstEl < sysParams.consts.storedWashNum - 4){
+			if (sysParams.consts.storedWashNum > 6 && firstEl < sysParams.consts.storedWashNum - 6){
 				firstEl++;
 				RefreshScreen();
 			}
@@ -87,19 +87,19 @@ void createFrame(void) {
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	if (errorsNum){
 		drawScrollButton(0);
-		uint8_t max = MIN(errorsNum,4);
+		uint8_t max = MIN(errorsNum,6);
 		for(uint8_t i = 0; i < max; i++){
 			offset = FIRST_CURSOR_POS_X + 9;
 			wtc_time_t time = intToWTCTime(displayData[max - i - 1].timeStamp);
-			offset += BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + i*STATIC_LINE_SPASER + 9, ITEM_HISTORY_ERROR[2] ,LEFT_MODE);
-			offset += BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + i*STATIC_LINE_SPASER + 9, getFormatedTimeFromSource("hh:mm DD.MM.YYYY",&time),LEFT_MODE);
+			offset += BSP_LCD_DisplayStringAt(offset,KEB_STATIC_LINE_Y + i*KEB_STATIC_LINE_SPASER + 4, ITEM_HISTORY_ERROR[2] ,LEFT_MODE);
+			offset += BSP_LCD_DisplayStringAt(offset,KEB_STATIC_LINE_Y + i*KEB_STATIC_LINE_SPASER + 4, getFormatedTimeFromSource("hh:mm DD.MM.YYYY",&time),LEFT_MODE);
 			
 		}
-		drawStaticLines();
+		//drawStaticLines();
 	} else {
 		BSP_LCD_SetBackColor(LCD_COLOR_WHITE);
 		BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
-		BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + STATIC_LINE_SPASER + 9, ITEM_HISTORY_ERROR[1],LEFT_MODE);
+		BSP_LCD_DisplayStringAt(offset,STATIC_LINE_Y + STATIC_LINE_SPASER + 10, ITEM_HISTORY_ERROR[1],LEFT_MODE);
 	}
 }
 

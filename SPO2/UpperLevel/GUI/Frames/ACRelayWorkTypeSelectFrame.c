@@ -34,9 +34,9 @@ int ShowACOutputFrame(void) {
 		for(uint8_t i = 1; i < LINE_NUM - 1; i++) {
 			if(menuLines[i].isPressed == true) {
 				//Make it blue
-				drawFillArcRec(menuLines[i].x - 9, menuLines[i].y - 7, menuLines[i].xSize, menuLines[i].ySize + 4, LCD_COLOR_BLUE);
-				BSP_LCD_SetBackColor(LCD_COLOR_BLUE);
-				BSP_LCD_SetTextColor(LCD_COLOR_WHITE);
+				drawFillArcRec(menuLines[i].x - 9, menuLines[i].y - 7, menuLines[i].xSize, menuLines[i].ySize + 4, LCD_COLOR_KEB_ALPFA_ORANGE);
+				BSP_LCD_SetBackColor(LCD_COLOR_KEB_ALPFA_ORANGE);
+				BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 				BSP_LCD_DisplayStringAt(menuLines[i].x, menuLines[i].y, ITEM_UNIVERSAL_OUTPUT_FRAME[i], LEFT_MODE);
 				menuLines[i].isPressed = false;
 			}
@@ -105,14 +105,19 @@ void createFrame(void) {
 	drawMainBar(true, true, SMALL_LOGO_X, SMALL_LOGO_Y, ITEM_AC_OUTPUT_FRAME[0]);
 	drawMainWindow();
 	drawStatusBarOkCancel();
-	drawStaticLines();
+	//drawStaticLines();
 	BSP_LCD_SetBackColor(LCD_COLOR_WHITE);
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	calcButParam();
 	for(uint8_t i = 0; i < LINE_NUM; i++) {
-        if(i == 1/* || i == 2*/)
-            drawTextLabel(menuLines[i].x - 9, menuLines[i].y - 7, menuLines[i].xSize, menuLines[i].ySize + 4,"");
-		BSP_LCD_DisplayStringAt(menuLines[i].x, menuLines[i].y, ITEM_AC_OUTPUT_FRAME[i+1], LEFT_MODE);
+        if(i == 1) {
+            BSP_LCD_SetBackColor(LCD_COLOR_KEB_ORANGE);
+            drawFillArcRec(menuLines[i].x - 9, menuLines[i].y - 7, menuLines[i].xSize, menuLines[i].ySize + 4, LCD_COLOR_KEB_ORANGE);
+        }
+        else{
+            BSP_LCD_SetBackColor(LCD_COLOR_WHITE);
+        }
+        BSP_LCD_DisplayStringAt(menuLines[i].x, menuLines[i].y, ITEM_AC_OUTPUT_FRAME[i+1], LEFT_MODE);
 	}
 	markLines();
 	/*Add buttons parameters*/

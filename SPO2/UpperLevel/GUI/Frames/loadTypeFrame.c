@@ -145,7 +145,7 @@ void RefreshScrollBar(void) {
 	BSP_LCD_SetTextColor(LCD_COLOR_BLACK);
 	
 	
-	drawStaticLines();
+	//drawStaticLines();
 	
 }
 void calcButParam() {

@@ -55,7 +55,7 @@
           <CreateHexFile>1</CreateHexFile>
           <DebugInformation>1</DebugInformation>
           <BrowseInformation>1</BrowseInformation>
-          <ListingPath></ListingPath>
+          <ListingPath>C:\Users\Alexandr\Documents\</ListingPath>
           <HexFormatSelection>1</HexFormatSelection>
           <Merge32K>0</Merge32K>
           <CreateBatchFile>0</CreateBatchFile>
@@ -2590,11 +2590,6 @@
               <FilePath>..\UpperLevel\TFT\Fonts\oxy_52.c</FilePath>
             </File>
             <File>
-              <FileName>arrowDownImg.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
-            </File>
-            <File>
               <FileName>arrowUpImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\arrowUpImg.c</FilePath>
@@ -2603,6 +2598,11 @@
               <FileName>dropButImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\dropButImg.c</FilePath>
+            </File>
+            <File>
+              <FileName>arrowDownImg.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
             </File>
             <File>
               <FileName>dropButImgRect.c</FileName>
@@ -3090,7 +3090,7 @@
           <CreateHexFile>1</CreateHexFile>
           <DebugInformation>1</DebugInformation>
           <BrowseInformation>1</BrowseInformation>
-          <ListingPath>C:\Users\DEVEL_Sasha\Documents\</ListingPath>
+          <ListingPath>C:\Users\Alexandr\Documents\</ListingPath>
           <HexFormatSelection>1</HexFormatSelection>
           <Merge32K>0</Merge32K>
           <CreateBatchFile>0</CreateBatchFile>
@@ -5727,11 +5727,6 @@
               <FilePath>..\UpperLevel\TFT\Fonts\oxy_52.c</FilePath>
             </File>
             <File>
-              <FileName>arrowDownImg.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
-            </File>
-            <File>
               <FileName>arrowUpImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\arrowUpImg.c</FilePath>
@@ -5740,6 +5735,11 @@
               <FileName>dropButImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\dropButImg.c</FilePath>
+            </File>
+            <File>
+              <FileName>arrowDownImg.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
             </File>
             <File>
               <FileName>dropButImgRect.c</FileName>
@@ -8813,11 +8813,6 @@
               <FilePath>..\UpperLevel\TFT\Fonts\oxy_52.c</FilePath>
             </File>
             <File>
-              <FileName>arrowDownImg.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
-            </File>
-            <File>
               <FileName>arrowUpImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\arrowUpImg.c</FilePath>
@@ -8826,6 +8821,11 @@
               <FileName>dropButImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\dropButImg.c</FilePath>
+            </File>
+            <File>
+              <FileName>arrowDownImg.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
             </File>
             <File>
               <FileName>dropButImgRect.c</FileName>
@@ -11848,11 +11848,6 @@
               <FilePath>..\UpperLevel\TFT\Fonts\oxy_52.c</FilePath>
             </File>
             <File>
-              <FileName>arrowDownImg.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
-            </File>
-            <File>
               <FileName>arrowUpImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\arrowUpImg.c</FilePath>
@@ -11861,6 +11856,11 @@
               <FileName>dropButImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\dropButImg.c</FilePath>
+            </File>
+            <File>
+              <FileName>arrowDownImg.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
             </File>
             <File>
               <FileName>dropButImgRect.c</FileName>
@@ -14883,11 +14883,6 @@
               <FilePath>..\UpperLevel\TFT\Fonts\oxy_52.c</FilePath>
             </File>
             <File>
-              <FileName>arrowDownImg.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
-            </File>
-            <File>
               <FileName>arrowUpImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\arrowUpImg.c</FilePath>
@@ -14896,6 +14891,11 @@
               <FileName>dropButImg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\UpperLevel\GUI\PicArrays\dropButImg.c</FilePath>
+            </File>
+            <File>
+              <FileName>arrowDownImg.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\UpperLevel\GUI\PicArrays\arrowDownImg.c</FilePath>
             </File>
             <File>
               <FileName>dropButImgRect.c</FileName>

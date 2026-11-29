@@ -3,7 +3,7 @@
 
 /*Macro and defines*/
 #define LOG_FIFO_SIZE 10
-#define LOG_DISPLAY_SIZE 4
+#define LOG_DISPLAY_SIZE 6
 
 #define MAX_ADRESS 0xFFFFFF
 
