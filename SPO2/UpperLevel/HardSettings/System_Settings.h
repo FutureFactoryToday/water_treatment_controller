@@ -30,7 +30,7 @@
 #define WRONG_RES_ON_VOLTAGE
 
 #define MAIN_VERSION 1
-#define SUB_VERSION 42 
+#define SUB_VERSION 43 
 #define TEST_NUM 1
 
 #define WRONG_RES_ON_VOLTAGE

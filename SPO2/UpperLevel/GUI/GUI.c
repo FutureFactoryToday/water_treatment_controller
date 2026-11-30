@@ -113,7 +113,8 @@ void initGUI(void){
 		frame = 0;
 		//BSP_LCD_SetTextColor(LCD_COLOR_YELLOW);
 		//offset += BSP_LCD_DisplayStringAt(BSP_LCD_GetXSize()/2, 285, "Загрузка настроек и инициализация", CENTER_MODE);
-		offset += BSP_LCD_DisplayStringAt(offset + 55, 245, "КЭБ КМ1", CENTER_MODE);
+		//offset += BSP_LCD_DisplayStringAt(offset + 55, 245, "КЭБ КМ1", CENTER_MODE);
+		offset += BSP_LCD_DisplayStringAt(offset + 55, 245, "КЛЭБ 1", CENTER_MODE);
 		itemIndex = 0;
 		LL_mDelay(2000);
 #endif	
